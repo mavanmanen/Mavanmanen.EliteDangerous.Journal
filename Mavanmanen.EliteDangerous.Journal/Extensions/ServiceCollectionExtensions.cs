@@ -6,13 +6,13 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace Mavanmanen.EliteDangerous.Journal.Extensions;
 
-public sealed record EventHandlerDefinition(Type EventType, Type EventArgumentType);
+internal sealed record EventHandlerDefinition(Type EventType, Type EventArgumentType);
 
+[UsedImplicitly(ImplicitUseTargetFlags.WithMembers)]
 public static class ServiceCollectionExtensions
 {
     extension(IServiceCollection services)
     {
-        [UsedImplicitly]
         public IServiceCollection AddEliteEventHandlers(Assembly assembly)
         {
             foreach (var eventHandlerType in FindValidJournalEventHandlers(assembly))
@@ -35,7 +35,6 @@ public static class ServiceCollectionExtensions
             return services;
         }
 
-        [UsedImplicitly]
         public IServiceCollection AddEliteJournalWatcher(string journalPath)
         {
             services.AddSingleton(new StatusWatcher(journalPath));
@@ -55,6 +54,6 @@ public static class ServiceCollectionExtensions
         ];
         
         private static bool IsJournalEventHandler(Type type) => type.IsGenericType && type.GetGenericTypeDefinition() == typeof(IEliteEventHandler<>);
-        private static bool IsJournalEventHandlerAttribute(Attribute attribute) => attribute.GetType().GetGenericTypeDefinition() == typeof(EliteEventHandlerAttribute<>);
+        private static bool IsJournalEventHandlerAttribute(Attribute attribute) => attribute.GetType().IsGenericType && attribute.GetType().GetGenericTypeDefinition() == typeof(EliteEventHandlerAttribute<>);
     }
 }

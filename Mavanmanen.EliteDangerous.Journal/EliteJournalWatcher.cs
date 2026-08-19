@@ -8,7 +8,7 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace Mavanmanen.EliteDangerous.Journal;
 
-public sealed class EliteJournalWatcher : IEliteJournalWatcher
+internal sealed class EliteJournalWatcher : IEliteJournalWatcher
 {
     private readonly JournalWatcher _journalWatcher;
     private readonly StatusWatcher _statusWatcher;
