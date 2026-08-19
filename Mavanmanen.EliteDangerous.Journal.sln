@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mavanmanen.EliteDangerous.Journal", "Mavanmanen.EliteDangerous.Journal\Mavanmanen.EliteDangerous.Journal.csproj", "{62D27DAD-380A-4049-8F29-B9E520B4EECD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EliteJournalReader", "libs\EliteJournalReader\EliteJournalReader\EliteJournalReader.csproj", "{29FD0B8C-848B-432E-A246-03D2FD053675}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62D27DAD-380A-4049-8F29-B9E520B4EECD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62D27DAD-380A-4049-8F29-B9E520B4EECD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62D27DAD-380A-4049-8F29-B9E520B4EECD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62D27DAD-380A-4049-8F29-B9E520B4EECD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29FD0B8C-848B-432E-A246-03D2FD053675}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29FD0B8C-848B-432E-A246-03D2FD053675}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29FD0B8C-848B-432E-A246-03D2FD053675}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29FD0B8C-848B-432E-A246-03D2FD053675}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
