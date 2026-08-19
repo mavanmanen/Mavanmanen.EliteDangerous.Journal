@@ -1,0 +1,4 @@
+[submodule "libs/EliteJournalReader"]
+	path = libs/EliteJournalReader
+	url = https://github.com/Mavanmanen/EliteJournalReader.git
+	branch = master
