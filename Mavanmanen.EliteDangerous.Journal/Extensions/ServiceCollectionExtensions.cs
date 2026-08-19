@@ -13,7 +13,7 @@ public static class ServiceCollectionExtensions
     extension(IServiceCollection services)
     {
         [UsedImplicitly]
-        public IServiceCollection AddJournalEventHandlers(Assembly assembly)
+        public IServiceCollection AddEliteEventHandlers(Assembly assembly)
         {
             foreach (var eventHandlerType in FindValidJournalEventHandlers(assembly))
             {
